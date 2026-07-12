@@ -1,0 +1,16 @@
+@media (max-width: 1270px) {
+  .maincontainer {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+}
+@media (max-width: 780px) {
+  .home {
+    display: none;
+  }
+  ul {
+    
+    gap: 32px;
+  }
+}
